@@ -316,7 +316,7 @@ class DiagnosticApp:
             ],
         )
         if not filepath:
-        return
+            return
         dt_text = datetime.datetime.now().strftime("%d.%m.%Y %H:%M:%S")
         pc_name = platform.node()
         os_name = f"{platform.system()} {platform.release()}"
